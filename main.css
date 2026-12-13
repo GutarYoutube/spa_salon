@@ -1,0 +1,52 @@
+body {
+    background-color: #dbd8a5;
+}
+
+.im1 {
+    display: block;   
+    margin-left: auto;
+    margin-right: auto;
+    width:75%;
+}
+
+.History {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.text {
+    text-align: center;
+}
+
+.yslygi {
+    padding-top: 50px;
+    text-align: center;
+}
+
+table {
+    width: 600px;
+    margin: 0 auto;
+}
+
+td {
+    text-align: center;
+}
+
+
+ol {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.anketa {
+    display: block;
+    width: 200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+audio {
+    width: 300px;
+    margin: 30px auto;
+    display: block; 
+}
