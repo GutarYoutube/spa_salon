@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!DOCTYPE html>
+<!DOCTYPE html PUBLIC
+"-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
 <html>
     <head>
@@ -9,7 +11,7 @@
     </head>
     <body>    
         <h1 class="nameTitle">СПА САЛОН "Золотой рыбак"</h1>
-        <img class="im1" src="image/Роскошный дзен-спа с золотым рыбаком.png" />
+        <img class="im1" src="image/spa.png" />
 
 
         <!--История создания-->
@@ -19,7 +21,7 @@
         <p class="text">Вроде бы это никак не повлияло на сам СПА САЛОН (цены увеличились на 1000%)</p>
 
         <h2 class="yslygi">Услуги</h2>
-        <table border="1">
+        <table>
             <tr>
                 <td>Массаж 1 час</td>
                 <td>1000 руб.</td>
@@ -50,6 +52,41 @@
             </tr>
         </table>
 
+        <h2 class="History">Забронировать услуги заранее.</h2>
+
+        <table>
+            <tr>
+                <td>Массаж 1 час</td>
+                <td><input type="number" id="massageCount" value="0" /></td>
+            </tr>
+            <tr>
+                <td>Баня 30 минут</td>
+                <td><input type="number" id="baniCount" value="0" /></td>
+            </tr>
+            <tr>
+                <td>Пиллинг</td>
+                <td><input type="number" id="pillingCount" value="0" /></td>
+            </tr>
+            <tr>
+                <td>Бассейн 1 час</td>
+                <td><input type="number" id="poolCount" value="0" /></td>
+            </tr>
+            <tr>
+                <td>Тайский массаж 1 час</td>
+                <td><input type="number" id="naiMassageCount" value="0" /></td>
+            </tr>
+        </table>
+
+        <button class="heh" id="calculateButton">Рассчитать</button>
+        <h2 class="result" id="result">Итого: 0 руб.</h2>
+        <p class="text">Выберите способ оплаты...</p>
+        <ul>
+            <button class="heh" id="pay1" >Оплатить золотыми рыбками</button>
+            <button class="heh" id="pay2" >Оплатить золотыми слитками</button>
+            <button class="heh" id="pay3" >Оплатить карточкой</button>
+        </ul>
+
+
         <h2 class="History">Где мы работаем?</h2>
         <ol>
             <li>г. Москва, ул. Пушкина, д. Колотушкина</li>
@@ -65,5 +102,7 @@
         <audio src="sounds/les.mp3" controls></audio>
         <audio src="sounds/zvuki-prirody-1_-kapli-dozhdya.mp3" controls></audio>
 
+        <script src="js/calculator.js"></script>
+        <script src="js/navigation1.js"></script>
     </body>
 </html>
