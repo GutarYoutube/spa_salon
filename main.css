@@ -24,6 +24,8 @@ body {
 }
 
 table {
+    border: 1px solid black;
+    border-collapse: collapse;
     width: 600px;
     margin: 0 auto;
 }
@@ -57,3 +59,13 @@ audio {
     padding-bottom: 30px;
 }
 
+.result {
+    text-align: center;
+}
+
+.heh {
+    border: 1px solid black;
+    width: 200px;
+    display: block;   
+    margin: 10px auto;
+}
